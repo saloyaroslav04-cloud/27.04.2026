@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    padding: 0%;
+    display: flex;
+    justify-content: center;
+}
+
+table,
+th,
+td {
+    border: 1px black solid;
+    text-align: center;
+    font-size: 30px;
+    border-collapse: collapse;
+    padding: 5px 15px;
+}
+
+th {
+    background-color: silver;
+}
+
+table {
+    background-image: url(../image2/380x240.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center center;
+}

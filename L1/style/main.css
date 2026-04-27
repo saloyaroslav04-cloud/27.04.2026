@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    padding: 0%;
+}
+.nav-link {
+    color: red;
+    text-transform: uppercase; 
+    /*великі літери*/
+    text-decoration: none; 
+    /*прибрати підкреслення*/
+    font-size: 18px;
+    font-weight: 900;
+    margin: 26px 36px;
+    display: inline-block;
+}
+header{
+    text-align: center;
+}
+.banner{
+    width: 100%;
+}
+.text{
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #373737;
+    text-align: center;
+}
+
+.section-head {
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #373737;
+    text-align: center;
+    margin: 40px;
+}
+
+.content {
+    font-weight: 400;
+    font-size: 16.5px;
+    line-height: 26px;
+    letter-spacing: 2px;
+    text-align: center;
+    color: #373737;
+    margin: 69px;
+}
+
+.btn-box {
+    text-align: center;
+}
+
+.btn {
+    background: black;
+    border-radius: 4px;
+    font-size: 12px;
+    text-transform: uppercase;
+    color:#ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 18px 42px;
+}
+
+.copyright-content {
+    text-align: end;
+    margin-right: 80px;
+    margin: 80px;
+}
